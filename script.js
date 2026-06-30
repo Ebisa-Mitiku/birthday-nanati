@@ -53,7 +53,7 @@ cake.style.display="block";
 /* MUSIC */
 function playMusic(){
 if(!musicPlayed){
-let audio = new Audio("https://www.bensound.com/bensound-music/bensound-happy.mp3");
+let audio = new Audio("birthday-audio.mp3");
 audio.loop = true;
 audio.play();
 musicPlayed = true;
