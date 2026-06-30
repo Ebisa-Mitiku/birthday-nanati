@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday Nanati ❤️</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- HOME (VISIBLE FIRST) -->
+      <div class="card" id="home">
+        <h1>🎉 Happy Birthday Nanati 🎉</h1>
+        <p>Today is your special day ❤️</p>
+        <br />
+        <button id="startBtn">🎁 Open Surprise</button>
+      </div>
+
+      <!-- GIFT -->
+      <div class="gift" id="gift" style="display: none">
+        <div class="box">🎁</div>
+        <p>Click the gift!</p>
+      </div>
+
+      <!-- LETTER -->
+      <div class="letter" id="letter" style="display: none">
+        <h2>💌 Dear Nanati</h2>
+        <p id="type"></p>
+      </div>
+
+      <!-- GALLERY -->
+      <div class="gallery" id="gallery" style="display: none">
+        <h2>📸 Memories</h2>
+        <div class="photos">
+          <img src="./photos/nani1.jpg" />
+          <img src="./photos/nani2.jpg" />
+          <img src="./photos/nani3.jpg" />
+        </div>
+      </div>
+
+      <!-- CAKE -->
+      <div class="cake" id="cake" style="display: none">
+        <h2>🎂 Make a Wish</h2>
+        <div class="candles">
+          <span>🕯</span>
+          <span>🕯</span>
+          <span>🕯</span>
+        </div>
+        <div class="cake-body">🎂</div>
+      </div>
+
+      <div id="fireworks"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

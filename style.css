@@ -1,0 +1,93 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+height:100vh;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(-45deg,#ff9a9e,#fad0c4,#fbc2eb);
+animation:bg 8s infinite;
+}
+
+@keyframes bg{
+0%{background-position:0%;}
+50%{background-position:100%;}
+100%{background-position:0%;}
+}
+
+.container{
+text-align:center;
+}
+
+/* HOME CARD */
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:30px;
+background:#ff4d6d;
+color:white;
+cursor:pointer;
+}
+
+/* GIFT */
+.gift{
+font-size:40px;
+cursor:pointer;
+text-align:center;
+}
+
+.box{
+font-size:100px;
+animation:float 2s infinite;
+}
+
+@keyframes float{
+50%{transform:translateY(-10px);}
+}
+
+/* LETTER */
+.letter{
+background:white;
+padding:20px;
+border-radius:15px;
+max-width:400px;
+}
+
+/* GALLERY */
+.gallery img{
+width:100px;
+margin:5px;
+border-radius:10px;
+}
+
+/* CAKE */
+.cake{
+font-size:40px;
+}
+
+.candles span{
+cursor:pointer;
+}
+
+/* FIREWORKS */
+#fireworks{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+}
